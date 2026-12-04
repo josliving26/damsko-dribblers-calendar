@@ -20,7 +20,10 @@ WARMUP = 20        # minutes before kick-off
 MATCH = 25 + 5 + 25  # 2x25 + 5 min half-time
 URL = "https://footy.netlify.app/fixtures"
 LAT, LON = "52.3171306", "4.9277207"
-LOC = "Football Club Amsterdam\\, Voetbalclub Duivendrecht\\, Buitensingel 8\\, 1114 BE Amsterdam"
+# Apple only shows the map pin when LOCATION = "<X-TITLE>\n<X-ADDRESS>" (the format Apple Calendar exports itself)
+PLACE = "Football Club Amsterdam"
+ADDRESS = "Voetbalclub Duivendrecht, Buitensingel 8, 1114 BE Amsterdam, Nederland"
+LOC = PLACE + "\\n" + ADDRESS.replace(",", "\\,")
 OUT = "damsko.ics"
 
 
@@ -68,8 +71,8 @@ for date, kickoff, opp, pitch in FIXTURES:
         f"SUMMARY:⚽ FOOTY: Damsko Dribblers vs {opp}",
         f"LOCATION:{LOC}",
         f"GEO:{LAT};{LON}",
-        f'X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Buitensingel 8, 1114 BE Amsterdam";'
-        f'X-APPLE-RADIUS=100;X-TITLE="Football Club Amsterdam":geo:{LAT},{LON}',
+        f'X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="{ADDRESS}";'
+        f'X-APPLE-RADIUS=150;X-APPLE-REFERENCEFRAME=1;X-TITLE="{PLACE}":geo:{LAT},{LON}',
         f"URL:{URL}",
         f"DESCRIPTION:Warm-up from {start:%H:%M}\\nKick-off {kickoff} – Pitch {pitch}\\n{URL}",
         "END:VEVENT",

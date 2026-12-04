@@ -26,102 +26,102 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:damsko-2026-12-08@footy
-DTSTAMP:20261204T105625Z
-LAST-MODIFIED:20261204T105625Z
+DTSTAMP:20261204T111409Z
+LAST-MODIFIED:20261204T111409Z
 DTSTART;TZID=Europe/Amsterdam:20261208T202000
 DTEND;TZID=Europe/Amsterdam:20261208T213500
 SUMMARY:⚽ FOOTY: Damsko Dribblers vs AFC Noord
-LOCATION:Football Club Amsterdam\, Voetbalclub Duivendrecht\, Buitensingel 
- 8\, 1114 BE Amsterdam
+LOCATION:Football Club Amsterdam\nVoetbalclub Duivendrecht\, Buitensingel 8
+ \, 1114 BE Amsterdam\, Nederland
 GEO:52.3171306;4.9277207
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Buitensingel 8, 1114 BE Am
- sterdam";X-APPLE-RADIUS=100;X-TITLE="Football Club Amsterdam":geo:52.31713
- 06,4.9277207
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Voetbalclub Duivendrecht, 
+ Buitensingel 8, 1114 BE Amsterdam, Nederland";X-APPLE-RADIUS=150;X-APPLE-R
+ EFERENCEFRAME=1;X-TITLE="Football Club Amsterdam":geo:52.3171306,4.9277207
 URL:https://footy.netlify.app/fixtures
 DESCRIPTION:Warm-up from 20:20\nKick-off 20:40 – Pitch 1\nhttps://footy.n
  etlify.app/fixtures
 END:VEVENT
 BEGIN:VEVENT
 UID:damsko-2026-12-15@footy
-DTSTAMP:20261204T105625Z
-LAST-MODIFIED:20261204T105625Z
+DTSTAMP:20261204T111409Z
+LAST-MODIFIED:20261204T111409Z
 DTSTART;TZID=Europe/Amsterdam:20261215T184000
 DTEND;TZID=Europe/Amsterdam:20261215T195500
 SUMMARY:⚽ FOOTY: Damsko Dribblers vs De Zevensprong
-LOCATION:Football Club Amsterdam\, Voetbalclub Duivendrecht\, Buitensingel 
- 8\, 1114 BE Amsterdam
+LOCATION:Football Club Amsterdam\nVoetbalclub Duivendrecht\, Buitensingel 8
+ \, 1114 BE Amsterdam\, Nederland
 GEO:52.3171306;4.9277207
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Buitensingel 8, 1114 BE Am
- sterdam";X-APPLE-RADIUS=100;X-TITLE="Football Club Amsterdam":geo:52.31713
- 06,4.9277207
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Voetbalclub Duivendrecht, 
+ Buitensingel 8, 1114 BE Amsterdam, Nederland";X-APPLE-RADIUS=150;X-APPLE-R
+ EFERENCEFRAME=1;X-TITLE="Football Club Amsterdam":geo:52.3171306,4.9277207
 URL:https://footy.netlify.app/fixtures
 DESCRIPTION:Warm-up from 18:40\nKick-off 19:00 – Pitch 1\nhttps://footy.n
  etlify.app/fixtures
 END:VEVENT
 BEGIN:VEVENT
 UID:damsko-2027-01-05@footy
-DTSTAMP:20261204T105625Z
-LAST-MODIFIED:20261204T105625Z
+DTSTAMP:20261204T111409Z
+LAST-MODIFIED:20261204T111409Z
 DTSTART;TZID=Europe/Amsterdam:20270105T212000
 DTEND;TZID=Europe/Amsterdam:20270105T223500
 SUMMARY:⚽ FOOTY: Damsko Dribblers vs Cargill
-LOCATION:Football Club Amsterdam\, Voetbalclub Duivendrecht\, Buitensingel 
- 8\, 1114 BE Amsterdam
+LOCATION:Football Club Amsterdam\nVoetbalclub Duivendrecht\, Buitensingel 8
+ \, 1114 BE Amsterdam\, Nederland
 GEO:52.3171306;4.9277207
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Buitensingel 8, 1114 BE Am
- sterdam";X-APPLE-RADIUS=100;X-TITLE="Football Club Amsterdam":geo:52.31713
- 06,4.9277207
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Voetbalclub Duivendrecht, 
+ Buitensingel 8, 1114 BE Amsterdam, Nederland";X-APPLE-RADIUS=150;X-APPLE-R
+ EFERENCEFRAME=1;X-TITLE="Football Club Amsterdam":geo:52.3171306,4.9277207
 URL:https://footy.netlify.app/fixtures
 DESCRIPTION:Warm-up from 21:20\nKick-off 21:40 – Pitch 2\nhttps://footy.n
  etlify.app/fixtures
 END:VEVENT
 BEGIN:VEVENT
 UID:damsko-2027-01-19@footy
-DTSTAMP:20261204T105625Z
-LAST-MODIFIED:20261204T105625Z
+DTSTAMP:20261204T111409Z
+LAST-MODIFIED:20261204T111409Z
 DTSTART;TZID=Europe/Amsterdam:20270119T212000
 DTEND;TZID=Europe/Amsterdam:20270119T223500
 SUMMARY:⚽ FOOTY: Damsko Dribblers vs Team Expat
-LOCATION:Football Club Amsterdam\, Voetbalclub Duivendrecht\, Buitensingel 
- 8\, 1114 BE Amsterdam
+LOCATION:Football Club Amsterdam\nVoetbalclub Duivendrecht\, Buitensingel 8
+ \, 1114 BE Amsterdam\, Nederland
 GEO:52.3171306;4.9277207
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Buitensingel 8, 1114 BE Am
- sterdam";X-APPLE-RADIUS=100;X-TITLE="Football Club Amsterdam":geo:52.31713
- 06,4.9277207
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Voetbalclub Duivendrecht, 
+ Buitensingel 8, 1114 BE Amsterdam, Nederland";X-APPLE-RADIUS=150;X-APPLE-R
+ EFERENCEFRAME=1;X-TITLE="Football Club Amsterdam":geo:52.3171306,4.9277207
 URL:https://footy.netlify.app/fixtures
 DESCRIPTION:Warm-up from 21:20\nKick-off 21:40 – Pitch 2\nhttps://footy.n
  etlify.app/fixtures
 END:VEVENT
 BEGIN:VEVENT
 UID:damsko-2027-01-26@footy
-DTSTAMP:20261204T105625Z
-LAST-MODIFIED:20261204T105625Z
+DTSTAMP:20261204T111409Z
+LAST-MODIFIED:20261204T111409Z
 DTSTART;TZID=Europe/Amsterdam:20270126T202000
 DTEND;TZID=Europe/Amsterdam:20270126T213500
 SUMMARY:⚽ FOOTY: Damsko Dribblers vs BB United
-LOCATION:Football Club Amsterdam\, Voetbalclub Duivendrecht\, Buitensingel 
- 8\, 1114 BE Amsterdam
+LOCATION:Football Club Amsterdam\nVoetbalclub Duivendrecht\, Buitensingel 8
+ \, 1114 BE Amsterdam\, Nederland
 GEO:52.3171306;4.9277207
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Buitensingel 8, 1114 BE Am
- sterdam";X-APPLE-RADIUS=100;X-TITLE="Football Club Amsterdam":geo:52.31713
- 06,4.9277207
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Voetbalclub Duivendrecht, 
+ Buitensingel 8, 1114 BE Amsterdam, Nederland";X-APPLE-RADIUS=150;X-APPLE-R
+ EFERENCEFRAME=1;X-TITLE="Football Club Amsterdam":geo:52.3171306,4.9277207
 URL:https://footy.netlify.app/fixtures
 DESCRIPTION:Warm-up from 20:20\nKick-off 20:40 – Pitch 1\nhttps://footy.n
  etlify.app/fixtures
 END:VEVENT
 BEGIN:VEVENT
 UID:damsko-2027-02-02@footy
-DTSTAMP:20261204T105625Z
-LAST-MODIFIED:20261204T105625Z
+DTSTAMP:20261204T111409Z
+LAST-MODIFIED:20261204T111409Z
 DTSTART;TZID=Europe/Amsterdam:20270202T192000
 DTEND;TZID=Europe/Amsterdam:20270202T203500
 SUMMARY:⚽ FOOTY: Damsko Dribblers vs FC De Stalen Neuzen
-LOCATION:Football Club Amsterdam\, Voetbalclub Duivendrecht\, Buitensingel 
- 8\, 1114 BE Amsterdam
+LOCATION:Football Club Amsterdam\nVoetbalclub Duivendrecht\, Buitensingel 8
+ \, 1114 BE Amsterdam\, Nederland
 GEO:52.3171306;4.9277207
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Buitensingel 8, 1114 BE Am
- sterdam";X-APPLE-RADIUS=100;X-TITLE="Football Club Amsterdam":geo:52.31713
- 06,4.9277207
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Voetbalclub Duivendrecht, 
+ Buitensingel 8, 1114 BE Amsterdam, Nederland";X-APPLE-RADIUS=150;X-APPLE-R
+ EFERENCEFRAME=1;X-TITLE="Football Club Amsterdam":geo:52.3171306,4.9277207
 URL:https://footy.netlify.app/fixtures
 DESCRIPTION:Warm-up from 19:20\nKick-off 19:40 – Pitch 2\nhttps://footy.n
  etlify.app/fixtures
