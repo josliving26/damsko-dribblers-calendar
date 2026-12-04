@@ -19,7 +19,14 @@ FIXTURES = [
 WARMUP = 20        # minutes before kick-off
 MATCH = 25 + 5 + 25  # 2x25 + 5 min half-time
 URL = "https://footy.netlify.app/fixtures"
-LAT, LON = "52.3171306", "4.9277207"
+LAT, LON = "52.317039", "4.927521"  # Apple Maps pin for Football Club Amsterdam
+# Apple Maps place ID, copied from an event exported from Apple Calendar
+MAPKIT_HANDLE = ("CAES7wIIrk0Qu8OU+rnAv5+dARoSCaiHDbuUKEpAEQtt7wnItRNAIoEBCglOZWRlcmxhbmQSAk5MGg1Ob29y"
+                 "ZC1Ib2xsYW5kKgxPdWRlci1BbXN0ZWwyFkFtc3RlcmRhbS1EdWl2ZW5kcmVjaHQ6BzExMTQgQkVCB1dpamsgMDBS"
+                 "DEJ1aXRlbnNpbmdlbFoBOGIOQnVpdGVuc2luZ2VsIDiKAQdXaWprIDAwKhdGb290YmFsbCBDbHViIEFtc3RlcmRh"
+                 "bTIOQnVpdGVuc2luZ2VsIDgyHjExMTQgQkUgQW1zdGVyZGFtLUR1aXZlbmRyZWNodDIJTmVkZXJsYW5kOC9QAVpv"
+                 "CjwIu8OU+rnAv5+dARISCaiHDbuUKEpAEQtt7wnItRNAGK5NkAMBmAMBogMRSTlEM0VGRTAzOUY0NTIxQkKiHy4I"
+                 "u8OU+rnAv5+dARohChdGb290YmFsbCBDbHViIEFtc3RlcmRhbRAAKgJubEAA")
 # Apple only shows the map pin when LOCATION = "<X-TITLE>\n<X-ADDRESS>" (the format Apple Calendar exports itself)
 PLACE = "Football Club Amsterdam"
 ADDRESS = "Voetbalclub Duivendrecht, Buitensingel 8, 1114 BE Amsterdam, Nederland"
@@ -71,9 +78,10 @@ for date, kickoff, opp, pitch in FIXTURES:
         f"SUMMARY:⚽ FOOTY: Damsko Dribblers vs {opp}",
         f"LOCATION:{LOC}",
         f"GEO:{LAT};{LON}",
-        f'X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="{ADDRESS}";'
+        f'X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="{ADDRESS}";X-APPLE-MAPKIT-HANDLE={MAPKIT_HANDLE};'
         f'X-APPLE-RADIUS=150;X-APPLE-REFERENCEFRAME=1;X-TITLE="{PLACE}":geo:{LAT},{LON}',
-        f"URL:{URL}",
+        "X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED",  # Apple "time to leave" alert
+        f"URL;VALUE=URI:{URL}",
         f"DESCRIPTION:Warm-up from {start:%H:%M}\\nKick-off {kickoff} – Pitch {pitch}\\n{URL}",
         "END:VEVENT",
     ]
